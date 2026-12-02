@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Olá, sou Gustavo!
+# 👋 E ai, Gustavo aqui!
 
 ### 💻 Desenvolvedor Full Stack — Sites · Apps Desktop · Apps Mobile
 
